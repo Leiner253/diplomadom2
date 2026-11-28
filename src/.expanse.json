@@ -1,0 +1,190 @@
+{
+  "entrySpaceId": "a3cba0ea-5bd2-4450-9389-e1d9a2f053bb",
+  "objects": {
+    "3e76f473-9166-4442-8101-b4534cf26b68": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.24,
+            "demora": 0,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/mosntruo/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/mosntruo/lod3.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "3e76f473-9166-4442-8101-b4534cf26b68",
+      "material": null,
+      "name": "mosntruo",
+      "order": 0.05131882111205743,
+      "parentId": "5072e3d8-980c-4f1a-9b7f-1a04f49c3925",
+      "position": [
+        0.013,
+        0.257,
+        0.89
+      ],
+      "rotation": [
+        0.7071067811865475,
+        0,
+        0,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.261,
+        0.213,
+        0.261
+      ]
+    },
+    "5072e3d8-980c-4f1a-9b7f-1a04f49c3925": {
+      "components": {},
+      "geometry": null,
+      "id": "5072e3d8-980c-4f1a-9b7f-1a04f49c3925",
+      "imageTarget": {
+        "name": "dragon"
+      },
+      "material": null,
+      "name": "Marcador · dragon",
+      "order": 4.5,
+      "parentId": "a3cba0ea-5bd2-4450-9389-e1d9a2f053bb",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "5357f654-31fd-4f6e-b681-f1313fc95547": {
+      "camera": {
+        "type": "perspective",
+        "fov": 60,
+        "nearClip": 0.01,
+        "farClip": 1000,
+        "xr": {
+          "xrCameraType": "world",
+          "phone": "AR",
+          "desktop": "disabled",
+          "headset": "disabled",
+          "direction": "back"
+        }
+      },
+      "components": {},
+      "geometry": null,
+      "id": "5357f654-31fd-4f6e-b681-f1313fc95547",
+      "material": null,
+      "name": "Cámara",
+      "order": 0.5,
+      "parentId": "a3cba0ea-5bd2-4450-9389-e1d9a2f053bb",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "69a95e10-3382-4e07-bcb9-022b37aaf07b": {
+      "components": {},
+      "geometry": null,
+      "id": "69a95e10-3382-4e07-bcb9-022b37aaf07b",
+      "light": {
+        "type": "directional",
+        "intensity": 1
+      },
+      "material": null,
+      "name": "Luz direccional",
+      "order": 2.5,
+      "parentId": "a3cba0ea-5bd2-4450-9389-e1d9a2f053bb",
+      "position": [
+        20,
+        50,
+        10
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "81823cba-d83d-4fec-8f0b-2d64de52afa1": {
+      "components": {},
+      "geometry": null,
+      "id": "81823cba-d83d-4fec-8f0b-2d64de52afa1",
+      "light": {
+        "type": "ambient"
+      },
+      "material": null,
+      "name": "Luz ambiental",
+      "order": 1.5,
+      "parentId": "a3cba0ea-5bd2-4450-9389-e1d9a2f053bb",
+      "position": [
+        10,
+        5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "spaces": {
+    "a3cba0ea-5bd2-4450-9389-e1d9a2f053bb": {
+      "activeCamera": "5357f654-31fd-4f6e-b681-f1313fc95547",
+      "id": "a3cba0ea-5bd2-4450-9389-e1d9a2f053bb",
+      "name": "Espacio principal"
+    }
+  }
+}

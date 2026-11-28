@@ -1,0 +1,27 @@
+{
+  "imagePath": "image-targets/dragon_luminance.png",
+  "resources": {
+    "originalImage": "dragon_original.png",
+    "croppedImage": "dragon_cropped.png",
+    "thumbnailImage": "dragon_thumbnail.png",
+    "luminanceImage": "dragon_luminance.png"
+  },
+  "name": "dragon",
+  "type": "PLANAR",
+  "metadata": null,
+  "moveable": false,
+  "physicalWidthInMeters": null,
+  "properties": {
+    "top": 0,
+    "left": 16,
+    "width": 196,
+    "height": 261,
+    "isRotated": false,
+    "originalWidth": 227,
+    "originalHeight": 261
+  },
+  "userMetadataIsJson": true,
+  "loadAutomatically": true,
+  "created": 1795885001628,
+  "updated": 1795885001628
+}
